@@ -946,18 +946,10 @@
   "https://www.offcn.com/sydw/2026/1205/1187243.html": "2026-12-05",
   "https://www.offcn.com/sydw/2026/1205/1187244.html": "2026-12-05",
   "https://www.offcn.com/sydw/2026/1205/1187242.html": "2026-12-05",
-  "https://www.fenbi.com/page/exam-information-detail/470913123119104": "2026-12-05"
+  "https://www.fenbi.com/page/exam-information-detail/470913123119104": "2026-12-05",
+  "https://www.offcn.com/sydw/2026/1206/1187246.html": "2026-12-06"
  },
  "events": [
-  {
-   "kind": "准考证开始",
-   "date": "2026-12-09",
-   "raw": "请于2026年12月9日08:00至12月12日24:00登录报名网站打印本人准考证（使用A4纸打印",
-   "url": "https://www.fenbi.com/page/exam-information-detail/470383403491328",
-   "title": "关于2026年下半年广元市事业单位公开考试专项招聘工作人员公",
-   "source": "粉笔·招考公告",
-   "added": "2026-11-12"
-  },
   {
    "kind": "准考证开始",
    "date": "2026-12-09",
@@ -2532,6 +2524,15 @@
    "title": "2026年12月江苏南京市教育系统部分事业单位公开招聘教师331人公告",
    "source": "华图·全国事业单位",
    "added": "2026-12-04"
+  },
+  {
+   "kind": "报名截止",
+   "date": "2026-12-15",
+   "raw": "报名时间自即日起至2026年12月15日17:00截止",
+   "url": "https://www.offcn.com/sydw/2026/1206/1187246.html",
+   "title": "2026上海师范大学公开招聘专职辅导员11人公告",
+   "source": "中公·全国事业单位",
+   "added": "2026-12-06"
   },
   {
    "kind": "笔试",
