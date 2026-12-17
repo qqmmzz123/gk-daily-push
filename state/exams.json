@@ -999,27 +999,17 @@
   "https://sydw.huatu.com/2026/1103/2876783.html": "2026-11-03",
   "https://sydw.huatu.com/2026/1103/2876780.html": "2026-11-03",
   "https://sydw.huatu.com/2026/1103/2876763.html": "2026-11-03",
-  "https://sydw.huatu.com/2026/1103/2876757.html": "2026-11-03"
+  "https://sydw.huatu.com/2026/1103/2876757.html": "2026-11-03",
+  "https://www.offcn.com/sydw/2026/1217/1188698.html": "2026-12-18",
+  "https://www.offcn.com/sydw/2026/1217/1188699.html": "2026-12-18",
+  "https://www.offcn.com/sydw/2026/1217/1188697.html": "2026-12-18",
+  "https://www.fenbi.com/page/exam-information-detail/469724541770752": "2026-12-18",
+  "https://www.fenbi.com/page/exam-information-detail/470206655522816": "2026-12-18",
+  "https://www.fenbi.com/page/exam-information-detail/469799800169472": "2026-12-18",
+  "https://www.fenbi.com/page/exam-information-detail/470183320249344": "2026-12-18",
+  "https://www.fenbi.com/page/exam-information-detail/471128293537792": "2026-12-18"
  },
  "events": [
-  {
-   "kind": "资格审查截止",
-   "date": "2026-12-23",
-   "raw": "准考证打印 通过资格初审且网上缴费成功者须于2026年12月23日登录报名平台，自行下载打印准",
-   "url": "https://www.fenbi.com/page/exam-information-detail/470880598388736",
-   "title": "南京市教育系统部分事业单位2026年12月公开招聘教师公告",
-   "source": "粉笔·招考公告",
-   "added": "2026-12-12"
-  },
-  {
-   "kind": "资格审查截止",
-   "date": "2026-12-23",
-   "raw": "（二）资格审查 1.资格审查时间：12月14日9:00至12月23日9:00",
-   "url": "https://www.offcn.com/sydw/2026/1214/1188248.html",
-   "title": "2026年荆州市事业单位面向“三支一扶”服务期满人员专项公开招聘36人公告",
-   "source": "中公·全国事业单位",
-   "added": "2026-12-14"
-  },
   {
    "kind": "资格审查截止",
    "date": "2026-12-23",
@@ -1127,6 +1117,15 @@
    "title": "克拉玛依市2026年下半年面向社会公开招聘事业单位工作人员资格审查的公告",
    "source": "中公·全国事业单位",
    "added": "2026-12-16"
+  },
+  {
+   "kind": "面试",
+   "date": "2026-12-23",
+   "raw": "面试时间：2026年12月23日下午2:30",
+   "url": "https://www.offcn.com/sydw/2026/1217/1188697.html",
+   "title": "2026四川乐山市犍为县农业农村局招聘特聘农技员3人公告",
+   "source": "中公·全国事业单位",
+   "added": "2026-12-18"
   },
   {
    "kind": "准考证开始",
@@ -3584,6 +3583,15 @@
    "title": "2026年辽宁开放大学（辽宁装备制造职业技术学院） 面向社会公开招聘高层次和急需紧缺 人才公告（第二批）",
    "source": "中公·全国事业单位",
    "added": "2026-12-17"
+  },
+  {
+   "kind": "报名截止",
+   "date": "2026-12-31",
+   "raw": "联系人：俞老师 联系方式：yhyu@zju.edu.cn 报名截止日期：2026年12月31日 岗位要求 一",
+   "url": "https://www.offcn.com/sydw/2026/1217/1188699.html",
+   "title": "2026浙江大学生物系统工程与食品科学学院智能生物产业装备创新团队招聘2人公告",
+   "source": "中公·全国事业单位",
+   "added": "2026-12-18"
   },
   {
    "kind": "缴费截止",
